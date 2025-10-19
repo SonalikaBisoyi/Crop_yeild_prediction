@@ -1,0 +1,13 @@
+
+📘 **Query:** How does rainfall affect rice yield?
+
+🔍 **Retrieved Context:**
+Rice requires high humidity and plenty of rainfall. Nitrogen has a strong positive impact on rice
+yield. Wheat grows best in moderate temperatures and low rainfall areas. High soil nitrogen and
+phosphorus improve wheat yield.
+
+💡 **System Reasoning (Simulated Response):**
+Based on the retrieved domain insights, the model would emphasize:
+- Rice requires high humidity and plenty of rainfall.
+- Wheat grows best in moderate temperatures and low rainfall areas.
+This knowledge could be combined with your trained forecasting model’s outputs to support crop advisory decisions.
